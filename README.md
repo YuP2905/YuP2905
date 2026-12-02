@@ -27,7 +27,8 @@ If you're working on something interesting or have tough technical problems to e
   <a href="https://nodejs.org/"><code><img src="assets/svg/nodejs.svg" height="20" alt="Node.js" /></code></a>
   <a href="https://vite.dev/"><code><img src="assets/svg/vite.svg" height="20" alt="Vite" /></code></a>
   <a href="https://vuejs.org/"><code><img src="assets/svg/vue.svg" height="20" alt="Vue" /></code></a>
-  <a href="https://threejs.org/"><code><img src="assets/svg/three.svg" height="20" alt="Three.js" /></code></a>
+  <a href="https://threejs.org/#gh-light-mode-only"><code><img src="assets/svg/three.svg" height="20" alt="Three.js" /></code></a>
+  <a href="https://threejs.org/#gh-dark-mode-only"><code><img src="assets/svg/three-dark.svg" height="20" alt="Three.js" /></code></a>
   <a href="https://fastapi.tiangolo.com/"><code><img src="assets/svg/fastAPI.svg" height="20" alt="FastAPI" /></code></a>
   <a href="https://ifcopenshell.org/"><code><img src="assets/svg/ifc_openshell.svg" height="20" alt="IFC OpenShell" /></code></a>
   <a href="https://www.cloudflare.com/"><code><img src="assets/svg/cloudflare.svg" height="20" alt="Cloudflare" /></code></a>
