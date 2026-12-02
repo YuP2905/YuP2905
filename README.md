@@ -17,29 +17,30 @@ If you're working on something interesting or have tough technical problems to e
 <div align="center">
   <strong>Tech Stack</strong><br>
   (not limited to)
-  <br><br>
-  <a href="https://www.python.org/"><code><img src="assets/svg/python.svg" height="20" alt="Python" /></code></a>
-  <a href="https://www.typescriptlang.org/"><code><img src="assets/svg/typescript.svg" height="20" alt="TypeScript" /></code></a>
-  <a href="https://pytorch.org/"><code><img src="assets/svg/pytorch.svg" height="20" alt="PyTorch" /></code></a>
-  <a href="https://github.com/pyg-team/pytorch_geometric"><code><img src="assets/svg/pyG.svg" height="20" alt="PyG" /></code></a>
-  <a href="https://www.tensorflow.org/"><code><img src="assets/svg/tensorflow.svg" height="20" alt="TensorFlow" /></code></a>
-  <a href="https://github.com/CrawlScript/tf_geometric"><code><img src="assets/svg/tfG.svg" height="20" alt="TF-GNN" /></code></a>
-  <a href="https://nodejs.org/"><code><img src="assets/svg/nodejs.svg" height="20" alt="Node.js" /></code></a>
-  <a href="https://vite.dev/"><code><img src="assets/svg/vite.svg" height="20" alt="Vite" /></code></a>
-  <a href="https://vuejs.org/"><code><img src="assets/svg/vue.svg" height="20" alt="Vue" /></code></a>
-  <a href="https://threejs.org/#gh-light-mode-only"><code><img src="assets/svg/three.svg" height="20" alt="Three.js" /></code></a>
-  <a href="https://threejs.org/#gh-dark-mode-only"><code><img src="assets/svg/three-dark.svg" height="20" alt="Three.js" /></code></a>
-  <a href="https://fastapi.tiangolo.com/"><code><img src="assets/svg/fastAPI.svg" height="20" alt="FastAPI" /></code></a>
-  <a href="https://ifcopenshell.org/"><code><img src="assets/svg/ifc_openshell.svg" height="20" alt="IFC OpenShell" /></code></a>
-  <a href="https://www.cloudflare.com/"><code><img src="assets/svg/cloudflare.svg" height="20" alt="Cloudflare" /></code></a>
-  <a href="https://www.raspberrypi.com/"><code><img src="assets/svg/raspberry_pi.svg" height="20" alt="Raspberry Pi" /></code></a>
-  <a href="https://github.com/NatLabRockies/EnergyPlus"><code><img src="assets/svg/energy_plus.svg" height="20" alt="EnergyPlus" /></code></a>
-  <a href="https://github.com/NatLabRockies/OpenStudio"><code><img src="assets/svg/openstudio.svg" height="20" alt="OpenStudio" /></code></a>
-  <a href="https://www.radiance-online.org/"><code><img src="assets/svg/radiance.svg" height="20" alt="Radiance" /></code></a>
-  <a href="https://www.rhino3d.com/"><code><img src="assets/svg/rhinoceros.svg" height="20" alt="Rhinoceros" /></code></a>
-  <a href="https://www.grasshopper3d.com/"><code><img src="assets/svg/grasshopper.svg" height="20" alt="Grasshopper" /></code></a>
+  <br/><br/>
+  <!-- The transparent images set row height while leaving the icon and its code background aligned as before. -->
+  <a href="https://www.python.org/"><code><img src="assets/svg/python.svg" height="20" alt="Python" /></code>&#8288;<img src="assets/svg/tech-stack-row-spacer.svg" height="24" alt="" /></a>
+  <a href="https://www.typescriptlang.org/"><code><img src="assets/svg/typescript.svg" height="20" alt="TypeScript" /></code>&#8288;<img src="assets/svg/tech-stack-row-spacer.svg" height="24" alt="" /></a>
+  <a href="https://pytorch.org/"><code><img src="assets/svg/pytorch.svg" height="20" alt="PyTorch" /></code>&#8288;<img src="assets/svg/tech-stack-row-spacer.svg" height="24" alt="" /></a>
+  <a href="https://github.com/pyg-team/pytorch_geometric"><code><img src="assets/svg/pyG.svg" height="20" alt="PyG" /></code>&#8288;<img src="assets/svg/tech-stack-row-spacer.svg" height="24" alt="" /></a>
+  <a href="https://www.tensorflow.org/"><code><img src="assets/svg/tensorflow.svg" height="20" alt="TensorFlow" /></code>&#8288;<img src="assets/svg/tech-stack-row-spacer.svg" height="24" alt="" /></a>
+  <a href="https://github.com/CrawlScript/tf_geometric"><code><img src="assets/svg/tfG.svg" height="20" alt="TF-GNN" /></code>&#8288;<img src="assets/svg/tech-stack-row-spacer.svg" height="24" alt="" /></a>
+  <a href="https://nodejs.org/"><code><img src="assets/svg/nodejs.svg" height="20" alt="Node.js" /></code>&#8288;<img src="assets/svg/tech-stack-row-spacer.svg" height="24" alt="" /></a>
+  <a href="https://vite.dev/"><code><img src="assets/svg/vite.svg" height="20" alt="Vite" /></code>&#8288;<img src="assets/svg/tech-stack-row-spacer.svg" height="24" alt="" /></a>
+  <a href="https://vuejs.org/"><code><img src="assets/svg/vue.svg" height="20" alt="Vue" /></code>&#8288;<img src="assets/svg/tech-stack-row-spacer.svg" height="24" alt="" /></a>
+  <a href="https://threejs.org/#gh-light-mode-only"><code><img src="assets/svg/three.svg" height="20" alt="Three.js" /></code>&#8288;<img src="assets/svg/tech-stack-row-spacer.svg" height="24" alt="" /></a>
+  <a href="https://threejs.org/#gh-dark-mode-only"><code><img src="assets/svg/three-dark.svg" height="20" alt="Three.js" /></code>&#8288;<img src="assets/svg/tech-stack-row-spacer.svg" height="24" alt="" /></a>
+  <a href="https://fastapi.tiangolo.com/"><code><img src="assets/svg/fastAPI.svg" height="20" alt="FastAPI" /></code>&#8288;<img src="assets/svg/tech-stack-row-spacer.svg" height="24" alt="" /></a>
+  <a href="https://ifcopenshell.org/"><code><img src="assets/svg/ifc_openshell.svg" height="20" alt="IFC OpenShell" /></code>&#8288;<img src="assets/svg/tech-stack-row-spacer.svg" height="24" alt="" /></a>
+  <a href="https://www.cloudflare.com/"><code><img src="assets/svg/cloudflare.svg" height="20" alt="Cloudflare" /></code>&#8288;<img src="assets/svg/tech-stack-row-spacer.svg" height="24" alt="" /></a>
+  <a href="https://www.raspberrypi.com/"><code><img src="assets/svg/raspberry_pi.svg" height="20" alt="Raspberry Pi" /></code>&#8288;<img src="assets/svg/tech-stack-row-spacer.svg" height="24" alt="" /></a>
+  <a href="https://github.com/NatLabRockies/EnergyPlus"><code><img src="assets/svg/energy_plus.svg" height="20" alt="EnergyPlus" /></code>&#8288;<img src="assets/svg/tech-stack-row-spacer.svg" height="24" alt="" /></a>
+  <a href="https://github.com/NatLabRockies/OpenStudio"><code><img src="assets/svg/openstudio.svg" height="20" alt="OpenStudio" /></code>&#8288;<img src="assets/svg/tech-stack-row-spacer.svg" height="24" alt="" /></a>
+  <a href="https://www.radiance-online.org/"><code><img src="assets/svg/radiance.svg" height="20" alt="Radiance" /></code>&#8288;<img src="assets/svg/tech-stack-row-spacer.svg" height="24" alt="" /></a>
+  <a href="https://www.rhino3d.com/"><code><img src="assets/svg/rhinoceros.svg" height="20" alt="Rhinoceros" /></code>&#8288;<img src="assets/svg/tech-stack-row-spacer.svg" height="24" alt="" /></a>
+  <a href="https://www.grasshopper3d.com/"><code><img src="assets/svg/grasshopper.svg" height="20" alt="Grasshopper" /></code>&#8288;<img src="assets/svg/tech-stack-row-spacer.svg" height="24" alt="" /></a>
 </div>
-
+<br/>
 💡 Always curious, always building. Let's create something amazing together! 🚀
 
 ## 🎯 2027 Goals
