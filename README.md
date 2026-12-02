@@ -1,54 +1,82 @@
 <h1 align="center">
   <i>
-    A wealth of information creates a poverty of attention — so <a href="https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf">Attention is all you need</a>.
+    A wealth of information creates a poverty of attention — so <a href="https://proceedings.neurips.cc/paper_files/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf">Attention Is All You Need</a>.
   </i>
 </h1>
 
 ## 👋 Hi
-I focus on building **AI applications (DL & RL)** and **Full-stack engineering**.
 
-If you're working on something interesting, or have tough technical problems to explore:
+I work on **deep and reinforcement learning**, **full-stack development** and **physics-based simulation**, and I enjoy carrying an idea from the math all the way to a working product.
+
+If you're working on something interesting or have tough technical problems to explore, let's talk:
 
 📫 [yangyupeng290@gmail.com](mailto:yangyupeng290@gmail.com)
-🌐 Personal site: [homepage](https://yup2905.github.io/yupfolio/) (*legacy, new version in progress*).
 
-<p align="center">
+🌐 Personal site: [Legacy](https://yup2905.github.io/yupfolio/) (*a new version `YupengHub` is in progress*)
+
+<div align="center">
   <strong>Tech Stack</strong><br>
   (not limited to)
   <br><br>
-  <code><img src="assets/svg/python.svg" height="20" alt="Python" /></code>
-  <code><img src="assets/svg/typescript.svg" height="20" alt="TypeScript" /></code>
-  <code><img src="assets/svg/pytorch.svg" height="20" alt="PyTorch" /></code>
-  <code><img src="assets/svg/tensorflow.svg" height="20" alt="TensorFlow" /></code>
-  <code><img src="assets/svg/fastAPI.svg" height="20" alt="FastAPI" /></code>
-  <code><img src="assets/svg/vite.svg" height="20" alt="Vite" /></code>
-  <code><img src="assets/svg/vue.svg" height="20" alt="Vue" /></code>
-  <code><img src="assets/svg/nodejs.svg" height="20" alt="Node.js" /></code>
-  <code><img src="assets/svg/cloudflare.svg" height="20" alt="Cloudflare" /></code>
-  <code ><img src="assets/svg/rhinoceros.svg" height="20" alt="Rhinoceros" /></code>
-  <code><img src="assets/svg/grasshopper.svg" height="20" alt="Grasshopper" /></code>
-</p>
+  <a href="https://www.python.org/"><code><img src="assets/svg/python.svg" height="20" alt="Python" /></code></a>
+  <a href="https://www.typescriptlang.org/"><code><img src="assets/svg/typescript.svg" height="20" alt="TypeScript" /></code></a>
+  <a href="https://pytorch.org/"><code><img src="assets/svg/pytorch.svg" height="20" alt="PyTorch" /></code></a>
+  <a href="https://github.com/pyg-team/pytorch_geometric"><code><img src="assets/svg/pyG.svg" height="20" alt="PyG" /></code></a>
+  <a href="https://www.tensorflow.org/"><code><img src="assets/svg/tensorflow.svg" height="20" alt="TensorFlow" /></code></a>
+  <a href="https://github.com/CrawlScript/tf_geometric"><code><img src="assets/svg/tfG.svg" height="20" alt="TF-GNN" /></code></a>
+  <a href="https://nodejs.org/"><code><img src="assets/svg/nodejs.svg" height="20" alt="Node.js" /></code></a>
+  <a href="https://vite.dev/"><code><img src="assets/svg/vite.svg" height="20" alt="Vite" /></code></a>
+  <a href="https://vuejs.org/"><code><img src="assets/svg/vue.svg" height="20" alt="Vue" /></code></a>
+  <a href="https://threejs.org/"><code><img src="assets/svg/three.svg" height="20" alt="Three.js" /></code></a>
+  <a href="https://fastapi.tiangolo.com/"><code><img src="assets/svg/fastAPI.svg" height="20" alt="FastAPI" /></code></a>
+  <a href="https://ifcopenshell.org/"><code><img src="assets/svg/ifc_openshell.svg" height="20" alt="IFC OpenShell" /></code></a>
+  <a href="https://www.cloudflare.com/"><code><img src="assets/svg/cloudflare.svg" height="20" alt="Cloudflare" /></code></a>
+  <a href="https://www.raspberrypi.com/"><code><img src="assets/svg/raspberry_pi.svg" height="20" alt="Raspberry Pi" /></code></a>
+  <a href="https://github.com/NatLabRockies/EnergyPlus"><code><img src="assets/svg/energy_plus.svg" height="20" alt="EnergyPlus" /></code></a>
+  <a href="https://github.com/NatLabRockies/OpenStudio"><code><img src="assets/svg/openstudio.svg" height="20" alt="OpenStudio" /></code></a>
+  <a href="https://www.radiance-online.org/"><code><img src="assets/svg/radiance.svg" height="20" alt="Radiance" /></code></a>
+  <a href="https://www.rhino3d.com/"><code><img src="assets/svg/rhinoceros.svg" height="20" alt="Rhinoceros" /></code></a>
+  <a href="https://www.grasshopper3d.com/"><code><img src="assets/svg/grasshopper.svg" height="20" alt="Grasshopper" /></code></a>
+</div>
 
 💡 Always curious, always building. Let's create something amazing together! 🚀
 
+## 🎯 2027 Goals
 
+- 🌐 **Finish `YupengHub`, my full-stack personal platform**
 
-## 🎯 2026 Goals
+  Grow the full stack built in 2026 into one platform that brings together my AI, GIS and simulation work.
 
-- 🌞 **Develop an online simulation application**
+- 🌊 **Learn CFD, from theory to OpenFOAM**
 
-  Build an interactive platform for online building simulation using **Ladybug’s Python library** and **Vue**.
+  Work through the math of the Navier–Stokes equations, then learn how **OpenFOAM** solves them with the finite volume method.
 
-- 🧠 **Build a reinforcement learning environment for lighting control**
+- 📄 **Finish two papers on data-driven simulation**
 
-  Design and implement a lighting control RL environment based on the **OpenAI Gym standard**.
+  Both apply modern machine learning to physics-based simulation. The first is nearly done, and I'll open-source the code for both so others can reproduce and build on the results.
 
-- 🛠️ **Review C#**
+- 🔍 **And more…**
 
-  Systematically revisit **C#** fundamentals and development practices.
+## 📝 2026 in Review
 
-- 🌐 **Rebuild personal website**
+- 🔀 **Develop an online building simulation app**
 
-  Refactor and improve the structure and functionality of the existing personal site.
+  Merged into `YupengHub` as its online simulation module, which is still in development.
 
-- 🔍 **Others**
+- ❌ **Build a reinforcement learning environment for lighting control**
+
+  Not done. I couldn't find a suitable simulation engine. Without one, a precomputed matrix of lighting results would turn the task into a multi-armed bandit problem.
+
+- ❌ **Review C#**
+
+  Not done. I didn't plan my time well, and most of it went into the personal website, lighting simulation research and other work.
+
+- 🚧 **Rebuild the personal website**
+
+  Built the full front-end and back-end stack of `YupengHub`. Development continues in 2027.
+
+- ✅ **Other work**
+
+  - Built [line-llms-bot](https://github.com/YuP2905/line-llms-bot), [cloudflare-warp-api-bridge](https://github.com/YuP2905/cloudflare-warp-api-bridge), [motion-fastapi-relay](https://github.com/YuP2905/motion-fastapi-relay), [elytra-component](https://github.com/YuP2905/elytra-component), [pi_cv_leds](https://github.com/YuP2905/pi_cv_leds) and more.
+  - Did a full review of Vue 2 and Vue 3.
+  - Nearly finished a paper on data-driven simulation.

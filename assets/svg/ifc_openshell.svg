@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420">
+  <defs>
+    <linearGradient id="left-green" x1="0" y1="0" x2="0" y2="98" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#39b54a"/>
+      <stop offset=".209" stop-color="#70bf47"/>
+      <stop offset=".413" stop-color="#98ca45"/>
+      <stop offset=".617" stop-color="#bad640"/>
+      <stop offset=".821" stop-color="#dee339"/>
+      <stop offset="1" stop-color="#f5ee30"/>
+    </linearGradient>
+    <linearGradient id="left-orange" x1="78" y1="0" x2="163.24" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f1592a"/>
+      <stop offset=".252" stop-color="#f3822d"/>
+      <stop offset=".487" stop-color="#f5a330"/>
+      <stop offset=".722" stop-color="#f6c432"/>
+      <stop offset="1" stop-color="#f5ee32"/>
+    </linearGradient>
+    <linearGradient id="right-orange" x1="0" y1="164.64" x2="0" y2="295.5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f5ee30"/>
+      <stop offset=".159" stop-color="#f6d532"/>
+      <stop offset=".35" stop-color="#f7ba31"/>
+      <stop offset=".58" stop-color="#f4992f"/>
+      <stop offset=".809" stop-color="#f2792c"/>
+      <stop offset="1" stop-color="#f1592a"/>
+    </linearGradient>
+    <linearGradient id="right-green" x1="171.91" y1="0" x2="341.92" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#39b54a"/>
+      <stop offset=".15" stop-color="#62bc48"/>
+      <stop offset=".297" stop-color="#81c346"/>
+      <stop offset=".445" stop-color="#9dcc44"/>
+      <stop offset=".592" stop-color="#b5d441"/>
+      <stop offset=".738" stop-color="#cddd3c"/>
+      <stop offset=".885" stop-color="#e5e635"/>
+      <stop offset="1" stop-color="#f5ee30"/>
+    </linearGradient>
+    <clipPath id="ribbon-outline">
+      <path d="M163.24 0.26C116.15 0.26 78.13 37.16 78.13 82.78V173.25C78.13 218.86 116.15 255.76 163.24 255.76V164.6C133.71 164.6 107.76 150.09 92.5 128.03C107.76 105.97 133.71 91.46 163.24 91.46Z M171.91 164.64C265.6 164.64 341.92 201.39 341.92 246.48V338.16C341.92 383.25 265.6 420 171.91 420V328.93C230.86 328.93 282.94 314.38 313.45 292.36C282.94 270.33 230.86 255.79 171.91 255.78Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#ribbon-outline)">
+    <path fill="url(#left-green)" d="M77 0h88v256H77z"/>
+    <path fill="url(#left-orange)" d="M77 82.09h1.13C78.13 127.7 116.15 164.6 163.24 164.6H165v92H77z"/>
+    <path fill="url(#right-green)" d="M171 164h172v256H171z"/>
+    <path fill="url(#right-orange)" d="M171 164H343V337.63H341.92C341.92 292.53 265.6 255.78 171.91 255.78H171z"/>
+  </g>
+</svg>
