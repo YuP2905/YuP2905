@@ -67,7 +67,7 @@ If you're working on something interesting or have tough technical problems to e
 
 - ❌ **Build a reinforcement learning environment for lighting control**
 
-  Not done. I couldn't find a suitable simulation engine. Without one, a precomputed matrix of lighting results would turn the task into a multi-armed bandit problem.
+  Not done. I couldn't find a fast enough lighting simulation engine. Running a simulation at every step would make it impractical for the agent to collect enough experience to learn a usable policy. If I used a precomputed matrix to look up results, each action would affect only the immediate reward. That would reduce the task to a multi-armed bandit, so there would be no need to use reinforcement learning for sequential decisions.
 
 - ❌ **Review C#**
 
@@ -79,6 +79,6 @@ If you're working on something interesting or have tough technical problems to e
 
 - ✅ **Other work**
 
-  - Built [line-llms-bot](https://github.com/YuP2905/line-llms-bot), [cloudflare-warp-api-bridge](https://github.com/YuP2905/cloudflare-warp-api-bridge), [motion-fastapi-relay](https://github.com/YuP2905/motion-fastapi-relay), [elytra-component](https://github.com/YuP2905/elytra-component), [pi_cv_leds](https://github.com/YuP2905/pi_cv_leds) and more.
+  - Built [line-llms-bot](https://github.com/YuP2905/line-llms-bot), [cloudflare-warp-api-bridge](https://github.com/YuP2905/cloudflare-warp-api-bridge), [motion-fastapi-relay](https://github.com/YuP2905/motion-fastapi-relay), [elytra-component](https://github.com/YuP2905/elytra-component), [pi-cv-leds](https://github.com/YuP2905/pi-cv-leds) and more.
   - Did a full review of Vue 2 and Vue 3.
   - Nearly finished a paper on data-driven simulation.
